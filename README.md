@@ -142,5 +142,9 @@ This project uses a public anonymised dataset for educational and analytical pur
 ## 13. Author
 
 **Mercylyne Ongach**
+## Dashboard Preview
 
+![Olist E-Commerce Dashboard](reports/dashboard.png)
+
+[View Full Dashboard](reports/dashboard.png)
 GitHub: [mercylyneongach-eng](https://github.com/mercylyneongach-eng)

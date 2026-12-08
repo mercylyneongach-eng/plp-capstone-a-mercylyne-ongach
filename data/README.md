@@ -10,7 +10,7 @@ This project uses the Brazilian E-Commerce Public Dataset by Olist, obtained fro
 
 **Platform:** Kaggle
 
-**Access date:** 8 December 2026
+**Access date:** 5 December 2026
 
 ## Dataset Description
 

@@ -126,7 +126,14 @@ The notebooks were developed using Google Colab and Google Drive. File paths may
 
 ## 11. Reports and Presentation
 
-Project reports, visualisations, stakeholder summaries and presentation materials will be added to the `reports/` and `figures/` folders.
+The project deliverables include:
+- Executive summary report
+- Exploratory data analysis and visualisations
+- Customer segmentation analysis
+- SQL analysis and business insights
+- Stakeholder dashboard
+- Stakeholder summary
+- Capstone presentation (PDF)
 
 ## 12. Ethics and Privacy
 

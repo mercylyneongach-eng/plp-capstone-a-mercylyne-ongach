@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Data files
+data/raw/
+data/processed/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
